@@ -17,5 +17,5 @@ This system is designed to automatically detect visible celestial objects in the
 ## Documentation
 - [[Bill-of-Material]]  
 - [[Mechanical ⚙️]]  
-- [[Electrical ⚡]]  
+- [[Electrical 🔌]]  
 - [[Software 💻]]
