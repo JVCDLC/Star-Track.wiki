@@ -1,1 +1,1 @@
-This page contains all the information to build the system
+This page contains all the information to build the system  Liste de piece à imprimer avec les paramettre recommandé(Wall, support, top layer, bottom layer, infill)
