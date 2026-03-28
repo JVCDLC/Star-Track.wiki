@@ -1,1 +1,0 @@
-This page contains all the information for the pcb and the wiring of the project
