@@ -1,4 +1,4 @@
-This page contains the list of everything that was used for this project Split by section. Please refer to [[Electrical⚡]] to have more information about the motors and drivers choices. The list of parts to print can be found in the [[Mechanical ⚙️]].
+This page contains the list of everything that was used for this project Split by section. Please refer to [[Electrical 🔌]] to have more information about the motors and drivers choices. The list of parts to print can be found in the [[Mechanical ⚙️]].
 ## Electrical parts
 | Description | Quantity | Link |
 | --------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------ |
