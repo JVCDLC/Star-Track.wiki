@@ -1,1 +1,0 @@
-This page contains the general information about the software, how to use it and how it works
