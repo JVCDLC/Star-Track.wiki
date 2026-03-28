@@ -1,0 +1,1 @@
+This page contains all the information to build the system
