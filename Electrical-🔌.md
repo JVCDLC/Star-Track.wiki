@@ -13,7 +13,7 @@ The image below shows the general wiring and layout of the PCB.
 All design files (schematics, PCB layout, and manufacturing files) can be found in the repository under:  
 `/hardware/electrical/pcb`
 
-The PCB was manufactured using JLCPCB.
+The PCB was manufactured using [JLCPCB](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010). To command it you need to get the zip folder in (Arduino_Mega_Shield/production/Arduino_Mega_Shield.zip) and put it in the quote section in there web site.
 
 ---
 
