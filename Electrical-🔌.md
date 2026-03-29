@@ -3,7 +3,16 @@
 ## Overview
 This section describes the general wiring of the Star-Track system, including the custom PCB and overall system connections.
 
+---
 
+## Wiring
+The schematic below illustrates how all components are interconnected within the system.
+
+> ❗ **WARNING:** MISSING IMAGE
+
+
+An emergency stop has been added for safety purposes, allowing immediate shutdown of the system when needed.
+---
 ## PCB
 A custom PCB was designed to simplify wiring and ensure that all components can be connected using dedicated connectors.
 
@@ -22,7 +31,7 @@ and upload it directly to the quote section on their website.
 
 ---
 
-## Features
+### Features
 
 - 4 motor channels compatible with different drivers (e.g., BTS7960 or other PWM drivers)
 - Support for stepper drivers (TMC2209 or A4988) on each motor channel
@@ -35,7 +44,7 @@ and upload it directly to the quote section on their website.
 
 ---
 
-## Design Overview
+### Design Overview
 
 To maximize versatility, the PCB includes 4 motor ports. Each port can be used with either a stepper motor or a driver for a DC motor. Also both can be used with an encoder.
 > ❗ **DISCLAIMER:** Support for stepper motor drivers is included in the PCB design but has not been tested. Use at your own risk.
@@ -50,14 +59,5 @@ The image below shows the general wiring and layout of the PCB.
 
 
 <img width="600" height="417" alt="Capture d’écran 2026-03-29 084229" src="https://github.com/user-attachments/assets/d550cedb-2283-44f3-b9f1-df5eef78cc17" />
----
-
-## Wiring
-The schematic below illustrates how all components are interconnected within the system.
-
-> ❗ **WARNING:** MISSING IMAGE
-
-
-An emergency stop has been added for safety purposes, allowing immediate shutdown of the system when needed.
 
 
