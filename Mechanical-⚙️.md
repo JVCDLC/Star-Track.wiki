@@ -5,15 +5,14 @@ You can find all the related CAD here : https://cad.onshape.com/documents/06bf23
 
 
 This page contains the list of everything that was used for this project split by section. Please refer to [[Electrical 🔌]] to have more information about the motors and drivers choices. The list of parts to print can be found in the [[Mechanical ⚙️]].
-## Electrical parts
-| **--- SECTION 1 ---** |  |  |  |  |
-| ----- | ----- | ----- | ----- | ----- | ----- |
+## 3D printed part
 | Part | Quantity | Wall | Infill | Top/Bottom layer | Support |
-| ----- | ----- | ----- | ----- | ----- | ----- |
+|------|----------|------|--------|------------------|---------|
+| **--- SECTION 1 ---** |  |  |  |  |  |
 | bob | 1 | 4 | 15% | 5 | X |
 | bob | 1 | 4 | 15% | 5 | X |
 | bob | 1 | 4 | 15% | 5 | X |
-| **--- SECTION 1 ---** |  |  |  |  |
-| **--- SECTION 1 ---** |  |  |  |  |
-| **--- SECTION 1 ---** |  |  |  |  |
-| **--- SECTION 1 ---** |  |  |  |  |
+| **--- SECTION 2 ---** |  |  |  |  |  |
+| bob | 1 | 4 | 15% | 5 | X |
+| bob | 1 | 4 | 15% | 5 | X |
+| bob | 1 | 4 | 15% | 5 | X |
