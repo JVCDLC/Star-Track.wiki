@@ -14,7 +14,7 @@ The schematic below illustrates how all components are interconnected within the
 
 An emergency stop (E-stop) is included for safety, allowing immediate shutdown of the system when required.
 
-### Power Supply
+**Power Supply**  
 The system is designed to operate with a 12V power source. Any standard 12V battery should be sufficient to power the system. For the Raspberry Pi 5 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 ---
 ## PCB
