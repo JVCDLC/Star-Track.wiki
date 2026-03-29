@@ -6,13 +6,32 @@ You can find all the related CAD here : https://cad.onshape.com/documents/06bf23
 
 This page contains the list of everything that was used for this project split by section. Please refer to [[Electrical 🔌]] to have more information about the motors and drivers choices. The list of parts to print can be found in the [[Mechanical ⚙️]].
 ## 3D printed part
-| Part | Quantity | Wall | Infill | Top/Bottom layer | Support |
-|------|----------|------|--------|------------------|---------|
-| **--- SECTION 1 ---** |  |  |  |  |  |
-| bob | 1 | 4 | 15% | 5 | X |
-| bob | 1 | 4 | 15% | 5 | X |
-| bob | 1 | 4 | 15% | 5 | X |
-| **--- SECTION 2 ---** |  |  |  |  |  |
-| bob | 1 | 4 | 15% | 5 | X |
-| bob | 1 | 4 | 15% | 5 | X |
-| bob | 1 | 4 | 15% | 5 | X |
+<table>
+  <tr>
+    <th>Part</th>
+    <th>Quantity</th>
+    <th>Wall</th>
+    <th>Infill</th>
+    <th>Top/Bottom layer</th>
+    <th>Support</th>
+  </tr>
+
+  <tr>
+    <td colspan="6"><b>SECTION 1</b></td>
+  </tr>
+
+  <tr>
+    <td>bob</td><td>1</td><td>4</td><td>15%</td><td>5</td><td>X</td>
+  </tr>
+  <tr>
+    <td>bob</td><td>1</td><td>4</td><td>15%</td><td>5</td><td>X</td>
+  </tr>
+
+  <tr>
+    <td colspan="6"><b>SECTION 2</b></td>
+  </tr>
+
+  <tr>
+    <td>bob</td><td>1</td><td>4</td><td>15%</td><td>5</td><td>X</td>
+  </tr>
+</table>
