@@ -2,8 +2,6 @@
 ## Overview
 This section describes the general wiring of the Star-Track system, including the custom PCB and overall system connections.
 
----
-
 ### Recommended Improvements
 It was decided to use DC motors with encoders to avoid missed ticks and reduce error accumulation during operation. We believe that using stepper motors with encoder feedback would provide better performance, offering higher precision and the ability to detect missed steps. This approach has been implemented at the hardware level, but it has not been tested. It is also not currently supported in the software.
 
@@ -38,8 +36,6 @@ and upload it directly to the quote section on their website.
 
 > ❗ **WARNING:** Do NOT exceed 5A through the PCB.
 
----
-
 ### Features
 
 - 4 motor channels compatible with different drivers (e.g., BTS7960 or other PWM drivers)
@@ -50,8 +46,6 @@ and upload it directly to the quote section on their website.
 - Joystick connector for optional manual control
 - Buzzer and RGB LED for improved user experience
 - 10 switch input ports
-
----
 
 ### Design Overview
 
