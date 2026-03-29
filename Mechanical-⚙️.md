@@ -4,7 +4,6 @@ This page contains all the information to build the system  Liste de piece à im
 You can find all the related CAD here : https://cad.onshape.com/documents/06bf23f97a46d342cd26a340/w/9534b8cbd1539cb87ada2126/e/4cc06f20a9fe7acc2bf40c5b
 
 
-This page contains the list of everything that was used for this project split by section. Please refer to [[Electrical 🔌]] to have more information about the motors and drivers choices. The list of parts to print can be found in the [[Mechanical ⚙️]].
 ## 3D printed part
 ### RIGHT ASCENSION GEARBOX
 | Part | Quantity | Wall | Infill | Top/Bottom layer | Support |
