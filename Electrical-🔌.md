@@ -4,7 +4,7 @@ This section describes the general wiring of the Star-Track system, including th
 
 ---
 
-## Recommended Improvements
+### Recommended Improvements
 It was decided to use DC motors with encoders to avoid missed ticks and reduce error accumulation during operation. We believe that using stepper motors with encoder feedback would provide better performance, offering higher precision and the ability to detect missed steps. This approach has been implemented at the hardware level, but it has not been tested. It is also not currently supported in the software.
 
 ---
@@ -17,10 +17,12 @@ The schematic below illustrates how all components are interconnected within the
 An emergency stop (E-stop) is included for safety, allowing immediate shutdown of the system when required.
 
 ### Power Supply
+
 The system is designed to operate with a 12V power source.  
 Any standard 12V battery should be sufficient to power the system. For the Raspberry Pi 5...............................................................................
 ---
 ## PCB
+
 A custom PCB was designed to simplify wiring and ensure that all components can be connected using dedicated connectors.
 
 <img width="827" height="445" alt="Capture d’écran 2026-03-29 084021" src="https://github.com/user-attachments/assets/a9c70805-6ff1-4fc4-be44-27810ad5cd13" />
