@@ -15,7 +15,7 @@ The schematic below illustrates how all components are interconnected within the
 An emergency stop (E-stop) is included for safety, allowing immediate shutdown of the system when required.
 
 ### Power Supply
-The system is designed to operate with a 12V power source. Any standard 12V battery should be sufficient to power the system. For the Raspberry Pi 5...............................................................................
+The system is designed to operate with a 12V power source. Any standard 12V battery should be sufficient to power the system. For the Raspberry Pi 5 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 ---
 ## PCB
 
@@ -56,7 +56,7 @@ The image below shows the general wiring and layout of the PCB.
 
 <img width="1153" height="842" alt="PCB SCHEMATICS" src="https://github.com/user-attachments/assets/69e7cafd-4648-422a-b50c-e24a179340c6" />
 
-* On the back of the PCB, you have pad where you can easely solder the MS subdivision setting to the GND or VCC depending of what you want
+*On the back of the PCB, you have pad where you can easely solder the MS subdivision setting to the GND or VCC depending of what you want
 
 
 <img width="600" height="417" alt="Capture d’écran 2026-03-29 084229" src="https://github.com/user-attachments/assets/d550cedb-2283-44f3-b9f1-df5eef78cc17" />
