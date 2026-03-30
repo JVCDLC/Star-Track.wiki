@@ -22,17 +22,23 @@ This page contains the list of everything that was used for this project split b
 ## Mechanical parts
 | Description | Quantity | Link |
 | --------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| 3D printing filament (PLA) |  Around 2 Kg | [Bambu Lab](https://ca.store.bambulab.com/products/pla-matte?id=43135540003056) |
-| Bearing | 00 | |
-| Bearing | 00 | |
-| Bearing | 00 | |
-| M3 x 10mm socket head screw | 00 | |
-| M3 x 10mm socket head screw | 00 | |
-| M3 x 10mm socket head screw | 00 | |
-| M3 x 10mm socket head screw | 00 | |
-| M3 x 10mm socket head screw | 00 | |
-| M3 x 10mm socket head screw | 00 | |
-| M3 x 10mm socket head screw | 00 | |
+| 3D printing filament (PLA) | 2 kg | [Bambu Lab](https://ca.store.bambulab.com/products/pla-matte?id=43135540003056) |
+| 6814 Bearing | 2 | [Amazon] (https://www.amazon.ca/ACROPIX-Bearings-70x90x10mm-Lubricated-Skateboard/dp/B0DHD16V1S/ref=sr_1_1?crid=3K1EQ3M6RPFTN&dib=eyJ2IjoiMSJ9.GFSxH7jA9N6rZnp5h61V7l7GRL3TetbqDQLt3UQm6m9sQNXg0ocL5HtGR_zfEua31vyCaajlg_w6dH5zX0vG918TcLuz3OEASlkLDEoDX9bvZZwNu9fHpwIveQOQ1jsTLYyidsSl_m6IaUT76SqhNCB2XUzAeTkLgqtSYvSrfzKFpeXukKJXvH99WuJHDekxlT6bbCHohBhdXEfhYNeY_enurxDmSEqVKBZTzB2wNxh37Z-CRc1JMkz1rAO75oJxKwqnjrkLr6TMCqdeuuTNq4mvLODRrIXnPxjKhmCE7qw.oXhSoDVeNj7LxZFtTmooZ1HaNLajsr_RuiZUwTZ7QtU&dib_tag=se&keywords=90mmx70%2Bbearing&qid=1774911124&sprefix=90mmx70%2Bbearing%2Caps%2C85&sr=8-1&th=1) |
+| 6704 Bearing | 9 | [Amazon](https://www.amazon.ca/HiPicco-MR6704-2RS-Bearings-Bearing-Pre-Lubricated/dp/B0C74SLLHY/ref=sr_1_2_sspa?crid=1G92PADNRZGBD&dib=eyJ2IjoiMSJ9.GyxHl__x3g91KeNKny_LzbSVpWJpaaJg31AeF0djMPaiE5EKB3Oid56mjg88iqHhjPPZmdTm3mZ8AnH6_-PT_60McTfoonRdI5jfcYpqELMRTjMqib6nwTP8QYYYEtyceAWOMNaEQq2QzXRARnq9bIO5hOFP5C8YQUUkeigRwq37Tb4zF2sSqkZyiF22TaGGIHCo47U1XPFEQ_3aSxKopaWKFz8Ex2_hBFKZmTu2GDWkZI8Y2WgVZ89dfCpEfkeoiHm88Iabe-ZPc0w08wJDIuQojPROOSIFXzQfDtjp-64.wOaD5W6u8BOynWnvyO_bnMp20ufeKNh-Ww3XTwA2RLo&dib_tag=se&keywords=6704%2Bbearing&qid=1774911256&sprefix=6704%2Bbearing%2Caps%2C89&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1) |
+| 688 Bearing | 00 | [Amazon](https://www.amazon.ca/688-2RS-Bearings-8x16x5mm-Deep-Groove-high-Speed/dp/B083535V35/ref=sr_1_2_sspa?crid=2D7VR6KZJUVJI&dib=eyJ2IjoiMSJ9.4pUbp8l8jpYh7iktmNPfGwtI6qRHG9ZhTnox3qG6kdURuaqn71oiW6tgmhMDT3TW84Ib6hixibKKkS6Bb9FeWmxXO1AvE1YIgRp0G8hRmrS0KgFIECwHzT2vDUddlJb1LxBq4fseUxYNh5okaEHDueNdX953LCAkWOnnHQDte6TD1dqEUdCInM7UjiZ_HoFplj1tF4_vuSgRAvk8PqqZvopmnQigNVo0gkI-9GltKqDEVefC2fIIewMNtozeuA3uZ939V26l1oyifi_czctUta3efDEFJvu1H-_Io4hPh6A.noEpeXN9GsiEDuDm16b4IIYfqURncG9xVUaFFLom5Ec&dib_tag=se&keywords=8x16x5&qid=1774911453&sprefix=8x16x5%2Caps%2C102&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) |
+| M2 x 0.4 mm x 6 mm, socket head screw | 12 | |
+| M2 x 0.4 mm x 8 mm, socket head screw | 6 | |
+| M2 x 0.4 mm x 10 mm, socket head screw | 4 | |
+| M2 x 0.4 mm x 16 mm, socket head screw | 4 | |
+| M3 x 0.5 mm x 8 mm, socket head screw | 37 | |
+| M3 x 0.5 mm x 10 mm, socket head screw | 14 | |
+| M3 x 0.5 mm x 12 mm, socket head screw | 107 | |
+| M3 x 0.5 mm x 16 mm, socket head screw | 70 | |
+| M3 x 0.5 mm x 25 mm, socket head screw | 6 | |
+| M3 x 0.5 mm x 30 mm, socket head screw | 12 | |
+| M3 x 0.5 mm x 35 mm, socket head screw | 12 | |
+| M3 x 0.5 mm, hex nuts | 98 | |
+
 
 
                                                                                                                         
