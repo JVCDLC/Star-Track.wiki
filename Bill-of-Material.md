@@ -22,7 +22,7 @@ This page contains the list of everything that was used for this project split b
 ## Mechanical parts
 | Description | Quantity | Link |
 | --------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| 3D printing filament (PLA) |  Around 2 Kg | |
+| 3D printing filament (PLA) |  Around 2 Kg | [Bambu Lab](https://ca.store.bambulab.com/products/pla-matte?id=43135540003056) |
 | Bearing | 00 | |
 | Bearing | 00 | |
 | Bearing | 00 | |
