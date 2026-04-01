@@ -87,7 +87,7 @@ The information below serves as a reference guide for assembling the main compon
 | M3 x 0.5 mm x 8 mm, socket head screw | 11 |
 | M2 x 0.4 mm x 16 mm, socket head screw | 2 |
 | M3 x 0.5 mm, hex nuts | 32 |
-<img width="1155" height="723" alt="Screenshot 2026-04-01 150746" src="https://github.com/user-attachments/assets/d684f70a-66f1-48e6-ad01-ea8de85da9e5" />
+<img width="1155" height="auto" alt="Screenshot 2026-04-01 150746" src="https://github.com/user-attachments/assets/d684f70a-66f1-48e6-ad01-ea8de85da9e5" />
 
 ### Base and Electrical Skeleton
 #### Required parts
