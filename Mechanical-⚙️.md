@@ -33,7 +33,7 @@ Unless specified otherwise in the exceptions table below, all parts should be pr
 The information below serves as a reference guide for assembling the main components of the Star-Track. For a comprehensive 3D visualization and interactive view of the assembly, please visit the [Star-Track OnShape project](https://cad.onshape.com/documents/06bf23f97a46d342cd26a340/w/9534b8cbd1539cb87ada2126/e/d9130ce2204f6848c99a1028). All required parts list exclude 3D prints.
  
 ### FOCUS
-#### Required parts
+Required parts
 | Part | Quantity |
 | ----- | ----- |
 | 50:1 Metal Gearmotor 37Dx70L mm 12V with 64 CPR Encoder | 1 |
@@ -44,7 +44,7 @@ The information below serves as a reference guide for assembling the main compon
 <img width="700" height="auto" alt="Screenshot 2026-04-01 145532" src="https://github.com/user-attachments/assets/eb3e6a23-18e7-488a-900d-e053154de7c8" />
 
 ### RA Cycloidal Gearbox
-#### Required parts
+Required parts
 | Part | Quantity |
 | ----- | ----- |
 | 165 RPM HD Premium Planetary Gear Motor w/Encoder | 1 |
@@ -60,7 +60,7 @@ The information below serves as a reference guide for assembling the main compon
 <img width="700" height="auto" alt="Screenshot 2026-04-01 144756" src="https://github.com/user-attachments/assets/e631ad11-381c-4b4f-9122-626e5403f22e" />
 
 ### DEC Cycloidal Gearbox
-#### Required parts
+Required parts
 | Part | Quantity |
 | ----- | ----- |
 | 165 RPM HD Premium Planetary Gear Motor w/Encoder | 1 |
@@ -75,7 +75,7 @@ The information below serves as a reference guide for assembling the main compon
 <img width="700" height="auto" alt="Screenshot 2026-04-01 144614" src="https://github.com/user-attachments/assets/1d146943-e30a-4048-b8bf-46f5195f1cc7" />
 
 ### Gearbox Joint
-#### Required parts
+Required parts
 | Part | Quantity |
 | ----- | ----- |
 | RA GEARBOX | 1 |
@@ -90,7 +90,7 @@ The information below serves as a reference guide for assembling the main compon
 <img width="700" height="auto" alt="Screenshot 2026-04-01 150746" src="https://github.com/user-attachments/assets/d684f70a-66f1-48e6-ad01-ea8de85da9e5" />
 
 ### Base and Electrical Skeleton
-#### Required parts
+Required parts
 | Part | Quantity |
 | ----- | ----- |
 | GEARBOX JOINT | 1 |
