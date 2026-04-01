@@ -23,10 +23,10 @@ Unless specified otherwise in the exceptions table below, all parts should be pr
 | Part | Quantity | Wall | Infill |
 | ----- | ----- | ----- | ----- |
 | [DEC ECCENTRIC SHAFT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/014%20-%20CYCLOIDAL%20GEARBOX/DEC%20ECCENTRIC%20SHAFT.stl) | 1 | 3 | 100% |
-| 014 - CYCLOIDAL GEARBOX/RA ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
-| 014 - CYCLOIDAL GEARBOX/ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
-| 014 - CYCLOIDAL GEARBOX/OUTPUT SHAFT.stl | 1 | 3 | 100% |
-| 009 - TRIPOD BRACKET/TELESCOPE TO TRIPOD MOUNT.stl | 1 | 8 | 15% |
-| OTHER/TELESCOPE MOUNT.stl | 1 | 8 | 15% |
+| [RA ECCENTRIC SHAFT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/014%20-%20CYCLOIDAL%20GEARBOX/RA%20ECCENTRIC%20SHAFT.stl) | 1 | 3 | 100% |
+| [ECCENTRIC SHAFT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/014%20-%20CYCLOIDAL%20GEARBOX/ECCENTRIC%20SHAFT.stl) | 1 | 3 | 100% |
+| [OUTPUT SHAFT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/014%20-%20CYCLOIDAL%20GEARBOX/OUTPUT%20SHAFT.stl) | 1 | 3 | 100% |
+| [TELESCOPE TO TRIPOD MOUNT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/009%20-%20TRIPOD%20BRACKET/TELESCOPE%20TO%20TRIPOD%20MOUNT.stl) | 1 | 8 | 15% |
+| [TELESCOPE MOUNT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/OTHER/TELESCOPE%20MOUNT.stl) | 1 | 8 | 15% |
 
 
