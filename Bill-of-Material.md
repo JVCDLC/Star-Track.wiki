@@ -20,6 +20,7 @@ This page contains the list of everything that was used for this project split b
 | Common ground RGB diode 5mm |  1 | |
 
 ## Mechanical parts
+The screw count includes all screws that can be used to assemble the telescope. Not all screws are required, and it is left to the user’s discretion to decide which ones should be installed based on their needs.
 | Description | Quantity | Link |
 | --------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------ |
 | 3D printing filament (PLA) | 2 kg | [Bambu Lab](https://ca.store.bambulab.com/products/pla-matte?id=43135540003056) |
