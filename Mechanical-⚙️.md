@@ -22,5 +22,11 @@ Unless specified otherwise in the exceptions table below, all parts should be pr
 ### Print Settings Exceptions 
 | Part | Quantity | Wall | Infill |
 | ----- | ----- | ----- | ----- |
-| BOTTOM STATOR | 1 | 8 | 15% |
+| DEC ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
+| RA ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
+| ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
+| OUTPUT SHAFT.stl | 1 | 3 | 100% |
+| TELESCOPE TO TRIPOD MOUNT.stl | 1 | 8 | 15% |
+| TELESCOPE MOUNT.stl | 1 | 8 | 15% |
+
 
