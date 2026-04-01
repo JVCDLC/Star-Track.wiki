@@ -29,4 +29,8 @@ Unless specified otherwise in the exceptions table below, all parts should be pr
 | [TELESCOPE TO TRIPOD MOUNT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/009%20-%20TRIPOD%20BRACKET/TELESCOPE%20TO%20TRIPOD%20MOUNT.stl) | 1 | 8 | 15% |
 | [TELESCOPE MOUNT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/OTHER/TELESCOPE%20MOUNT.stl) | 1 | 8 | 15% |
 
+## Assembly
+The information below serves as a reference guide for assembling the main components of the Star-Track. For a comprehensive 3D visualization and interactive view of the assembly, please visit the [Star-Track OnShape project](https://cad.onshape.com/documents/06bf23f97a46d342cd26a340/w/9534b8cbd1539cb87ada2126/e/d9130ce2204f6848c99a1028)
+### 
+
 
