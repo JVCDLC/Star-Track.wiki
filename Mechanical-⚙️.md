@@ -6,7 +6,7 @@ You can find all the related CAD here : https://cad.onshape.com/documents/06bf23
 
 ### Recommended Improvements
 
-For parts inside the gearboxes, it is better to use a filament such as nylon, but it is more complex and costly to print. Another acceptable option is ABS. Both materials can tolerate higher temperatures and offer a lower friction coefficient.It is also possible to add a lubricant, such as PTFE grease, to further reduce friction and improve longevity. Using PLA without lubrication can work, but backlash and wear will occur much faster. Additionally, light sanding of the surfaces that are in contact during movement can help reduce friction and improve performance.
+For parts inside the gearboxes, it is better to use a filament such as nylon, but it is more complex and costly to print. Another acceptable option is ABS. Both materials can tolerate higher temperatures and offer a lower friction coefficient.It is also possible to add a lubricant, such as PTFE grease, to further reduce friction and improve longevity. Using PLA without lubrication can work (the initial proof of concept was fully printed in PLA), but backlash and wear will occur much faster. Additionally, light sanding of the surfaces that are in contact during movement can help reduce friction and improve performance.
 
 
 ## 3D printed part
