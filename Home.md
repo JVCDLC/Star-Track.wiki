@@ -19,3 +19,10 @@ This system is designed to automatically detect visible celestial objects in the
 - [[Mechanical ⚙️]]  
 - [[Electrical 🔌]]  
 - [[Software 💻]]
+## Contribution
+- Anthony Dubé
+- Antoine Desgranges
+- Emile Jomphe
+- Francis Hébert
+- Josserand-Pierre Gay
+- Simon Guilemette
