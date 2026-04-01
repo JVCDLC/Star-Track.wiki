@@ -41,7 +41,7 @@ The information below serves as a reference guide for assembling the main compon
 | M3 x 0.5 mm x 16 mm, socket head screw | 4 |
 | M3 x 0.5 mm x 8 mm, socket head screw | 2 |
 | M2 x 0.4 mm x 16 mm, socket head screw | 2 |
-<img width="946" height="659" alt="Screenshot 2026-04-01 145532" src="https://github.com/user-attachments/assets/eb3e6a23-18e7-488a-900d-e053154de7c8" />
+<img width="946" height="auto" alt="Screenshot 2026-04-01 145532" src="https://github.com/user-attachments/assets/eb3e6a23-18e7-488a-900d-e053154de7c8" />
 
 ### RA Cycloidal Gearbox
 #### Required parts
@@ -57,7 +57,7 @@ The information below serves as a reference guide for assembling the main compon
 | M3 x 0.5 mm x 12 mm, socket head screw | 6 |
 | M3 x 0.5 mm x 8 mm, socket head screw | 4 |
 | M3 x 0.5 mm, hex nuts | 24 |
-<img width="1292" height="636" alt="Screenshot 2026-04-01 144756" src="https://github.com/user-attachments/assets/e631ad11-381c-4b4f-9122-626e5403f22e" />
+<img width="1292" height="auto" alt="Screenshot 2026-04-01 144756" src="https://github.com/user-attachments/assets/e631ad11-381c-4b4f-9122-626e5403f22e" />
 
 ### DEC Cycloidal Gearbox
 #### Required parts
@@ -72,7 +72,7 @@ The information below serves as a reference guide for assembling the main compon
 | M3 x 0.5 mm x 16 mm, socket head screw | 14 |
 | M3 x 0.5 mm x 8 mm, socket head screw | 4 |
 | M3 x 0.5 mm, hex nuts | 16 |
-<img width="1246" height="442" alt="Screenshot 2026-04-01 144614" src="https://github.com/user-attachments/assets/1d146943-e30a-4048-b8bf-46f5195f1cc7" />
+<img width="1246" height="auto" alt="Screenshot 2026-04-01 144614" src="https://github.com/user-attachments/assets/1d146943-e30a-4048-b8bf-46f5195f1cc7" />
 
 ### Gearbox Joint
 #### Required parts
