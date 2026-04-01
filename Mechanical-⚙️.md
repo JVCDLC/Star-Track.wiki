@@ -22,7 +22,7 @@ Unless specified otherwise in the exceptions table below, all parts should be pr
 ### Print Settings Exceptions 
 | Part | Quantity | Wall | Infill |
 | ----- | ----- | ----- | ----- |
-|[https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/014%20-%20CYCLOIDAL%20GEARBOX/DEC%20ECCENTRIC%20SHAFT.stl](https://github.com) DEC ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
+| [DEC ECCENTRIC SHAFT.stl](https://github.com/JVCDLC/Star-Track/blob/1fcfb3824232e196c38da5018222b40d543bc8ec/3D%20prints%20files/014%20-%20CYCLOIDAL%20GEARBOX/DEC%20ECCENTRIC%20SHAFT.stl) | 1 | 3 | 100% |
 | 014 - CYCLOIDAL GEARBOX/RA ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
 | 014 - CYCLOIDAL GEARBOX/ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
 | 014 - CYCLOIDAL GEARBOX/OUTPUT SHAFT.stl | 1 | 3 | 100% |
