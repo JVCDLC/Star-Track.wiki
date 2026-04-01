@@ -100,6 +100,7 @@ The information below serves as a reference guide for assembling the main compon
 | M2 x 0.4 mm x 8 mm, socket head screw | 6 |
 | M2 x 0.4 mm x 6 mm, socket head screw | 12 |
 | M3 x 0.5 mm, hex nuts | 26 |
+<img width="1512" height="auto" alt="Presentation1" src="https://github.com/user-attachments/assets/7786ac9d-b585-461c-b1b8-77d2bc992586" />
 
 
 
