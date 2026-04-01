@@ -4,6 +4,11 @@ This page contains all the information to build the system  Liste de piece à im
 You can find all the related CAD here : https://cad.onshape.com/documents/06bf23f97a46d342cd26a340/w/9534b8cbd1539cb87ada2126/e/4cc06f20a9fe7acc2bf40c5b
 
 
+### Recommended Improvements
+
+For parts inside the gearboxes, it is better to use a filament such as nylon, but it is more complex and costly to print. Another acceptable option is ABS. Both materials can tolerate higher temperatures and offer a lower friction coefficient.It is also possible to add a lubricant, such as PTFE grease, to further reduce friction and improve longevity. Using PLA without lubrication can work, but backlash and wear will occur much faster. Additionally, light sanding of the surfaces that are in contact during movement can help reduce friction and improve performance.
+
+
 ## 3D printed part
 ### RIGHT ASCENSION GEARBOX
 | Part | Quantity | Wall | Infill | Top/Bottom layer | Support |
