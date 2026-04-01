@@ -22,11 +22,11 @@ Unless specified otherwise in the exceptions table below, all parts should be pr
 ### Print Settings Exceptions 
 | Part | Quantity | Wall | Infill |
 | ----- | ----- | ----- | ----- |
-| DEC ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
-| RA ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
-| ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
-| OUTPUT SHAFT.stl | 1 | 3 | 100% |
-| TELESCOPE TO TRIPOD MOUNT.stl | 1 | 8 | 15% |
-| TELESCOPE MOUNT.stl | 1 | 8 | 15% |
+| 014 - CYCLOIDAL GEARBOX/DEC ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
+| 014 - CYCLOIDAL GEARBOX/RA ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
+| 014 - CYCLOIDAL GEARBOX/ECCENTRIC SHAFT.stl | 1 | 3 | 100% |
+| 014 - CYCLOIDAL GEARBOX/OUTPUT SHAFT.stl | 1 | 3 | 100% |
+| 009 - TRIPOD BRACKET/TELESCOPE TO TRIPOD MOUNT.stl | 1 | 8 | 15% |
+| OTHER/TELESCOPE MOUNT.stl | 1 | 8 | 15% |
 
 
