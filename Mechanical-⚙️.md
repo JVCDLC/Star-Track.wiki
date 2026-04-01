@@ -1,7 +1,7 @@
 This page contains all the information to build the system. All the material needed is listed in [[Bill of Material]].  Liste de piece à imprimer avec les paramettre recommandé(Wall, support, top layer, bottom layer, infill)
 
 
-You can find all the related CAD here : https://cad.onshape.com/documents/06bf23f97a46d342cd26a340/w/9534b8cbd1539cb87ada2126/e/4cc06f20a9fe7acc2bf40c5b
+You can find all the related CAD here : https://cad.onshape.com/documents/06bf23f97a46d342cd26a340/w/9534b8cbd1539cb87ada2126/e/d9130ce2204f6848c99a1028
 
 
 ### Recommended Improvements
