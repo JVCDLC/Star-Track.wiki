@@ -10,17 +10,16 @@ For parts inside the gearboxes, it is better to use a filament such as nylon, bu
 
 
 ## 3D printed part
-By default, all 3D-printed components require a quantity of one. Parts requiring multiple copies are identified by a prefix in their filename. For example, (2X) CYCLOIDAL DISK 23.stl indicates that two units must be printed for a successful star tracker assembly.
+By default, all 3D-printed components require a quantity of one. Parts requiring multiple copies are identified by a prefix in their filename. For example, (2X) CYCLOIDAL DISK 23.stl indicates that two units must be printed for a successful Star-Track assembly.
 
 ### Default Print Settings
 Unless specified otherwise in the exceptions table below, all parts should be printed using these standard settings:
 
-Walls: 4
+- Walls: 4
+- Infill: 15%
+- Supports: Enabled
 
-Infill: 15%
-
-Supports: Enabled
-
+### Print Settings Exceptions 
 | Part | Quantity | Wall | Infill |
 | ----- | ----- | ----- | ----- |
 | BOTTOM STATOR | 1 | 8 | 15% |
