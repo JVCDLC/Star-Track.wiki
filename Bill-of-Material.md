@@ -15,8 +15,8 @@ This page contains the list of everything that was used for this project split b
 | Kit of PCB header connectors |  1 | [Aliexpress](https://www.aliexpress.com/item/4000873858801.html?spm=a2g0o.productlist.main.2.594aU8x2U8x22V&algo_pvid=5b2e121f-d33b-4074-a767-23388f2dc4da&algo_exp_id=5b2e121f-d33b-4074-a767-23388f2dc4da-1&pdp_ext_f=%7B%22order%22%3A%228733%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21CAD%213.48%213.47%21%21%212.46%212.45%21%4021033d1217747093342057739e083a%2110000010058190554%21sea%21CA%216284861659%21X%211%210%21n_tag%3A-29919%3Bd%3Adf92d942%3Bm03_new_user%3A-29895&curPageLogUid=kI14fO79Gf7p&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A4000873858801%7C_p_origin_prod%3A) |
 | Throught-hole resistor 10kΩ |  10 | |
 | Throught-hole resistor 220Ω |  3 | |
-| 22 AWG Wire for signal |  around 50m | |
-| 18 AWG Wire for power |  around 10m | |
+| 22 stranded AWG wire for signal |  around 50m | |
+| 18 stranded AWG wire for power |  around 10m | |
 | Common ground RGB diode 5mm |  1 | |
 
 ## Mechanical parts
