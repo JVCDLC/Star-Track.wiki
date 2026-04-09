@@ -17,7 +17,7 @@ An emergency stop (E-stop) is included for safety, allowing immediate shutdown o
 
 ### Power Supply
 
-The system is designed to operate with a 12V power source. Any standard 12V battery should be sufficient to power the system. For the Raspberry Pi 5 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+The system is designed to operate with a 12V power source. Any standard 12V battery should be sufficient to power the system. For the Raspberry Pi 5, a phone battery is used to power it.
 
 ---
 ## PCB
@@ -50,7 +50,7 @@ and upload it directly to the quote section on their website.
 
 ### Design Overview
 
-To maximize versatility, the PCB includes 4 motor ports. Each port can be used with either a stepper motor or a driver for a DC motor. Also both can be used with an encoder.
+To maximize versatility, the PCB includes 4 motor ports. Each port can be used with either a stepper motor or a driver for a DC motor. Also, both can be used with an encoder.
 > ❗ **DISCLAIMER:** Support for stepper motor drivers is included in the PCB design but has not been tested. Use at your own risk.
 
 All encoder and switch inputs are connected to interrupt-capable pins for improved responsiveness and accuracy.
@@ -59,7 +59,7 @@ The image below shows the general wiring and layout of the PCB.
 
 <img width="1153" height="842" alt="PCB SCHEMATICS" src="https://github.com/user-attachments/assets/69e7cafd-4648-422a-b50c-e24a179340c6" />
 
-*On the back of the PCB, you have pad where you can easely solder the MS subdivision setting to the GND or VCC depending of what you want
+*On the back of the PCB, you have pad where you can easily solder the MS subdivision setting to the GND or VCC depending of what you want
 
 
 <img width="600" height="417" alt="Capture d’écran 2026-03-29 084229" src="https://github.com/user-attachments/assets/d550cedb-2283-44f3-b9f1-df5eef78cc17" />
