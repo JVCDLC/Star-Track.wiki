@@ -15,7 +15,7 @@ This system is designed to automatically detect visible celestial objects in the
 - Open-source hardware and software
 
 ## Documentation
-- [[Bill-of-Material]]  
+- [[Bill of Material]]  
 - [[Mechanical ⚙️]]  
 - [[Electrical 🔌]]  
 - [[Software 💻]]
