@@ -22,7 +22,7 @@ This system is designed to automatically detect visible celestial objects in the
 ## Contribution
 - Anthony Dubé
 - Antoine Desgranges
-- Emile Jomphe
+- Émile Jomphe
 - Francis Hébert
 - Josserand-Pierre Gay
 - Simon Guilemette
