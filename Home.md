@@ -1,8 +1,7 @@
 # Star-Track Project
 
 ## Overview
-The goal of this project is to design and build a conversion kit that can be installed on a manual telescope to automate its adjustments.  
-This system is designed to automatically detect visible celestial objects in the sky and adjust the telescope’s orientation accordingly, as well as control the lens focus.  
+The goal of this project is to design and build a conversion kit that can be installed on a manual telescope to automate its adjustments. This system is designed to automatically detect visible celestial objects in the sky and adjust the telescope’s orientation accordingly, as well as control the lens focus.  
 
 ## Features
 - Automated object tracking
