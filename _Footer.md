@@ -9,7 +9,7 @@ A step‑by‑step guide to operate the Star‑Track telescope system.
 Before starting, make sure everything is correctly installed:
 
 * The telescope is **fully built**  
-  *See: `mechanical/` and `electrical/` folders*
+  *See: `Mechanical ⚙️/` and `electrical/` folders*
 * The **UI software is running**  
   *See: `software/` folder*
 * The **camera is connected to the Raspberry Pi BEFORE launching the UI**  
