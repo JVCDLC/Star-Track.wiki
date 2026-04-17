@@ -1,4 +1,4 @@
-# 📐 Mathematical Model – Celestial Localization & Motor Control
+# Mathematical Model – Celestial Localization & Motor Control
 
 This document explains the mathematical foundations used by the Star‑Track telescope to convert astronomical coordinates (Right Ascension & Declination) into motor positions, and to translate camera‑based corrections into RA/Dec motor movements.
 
