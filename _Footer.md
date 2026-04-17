@@ -1,10 +1,10 @@
-# ⭐ Star‑Track Telescope – User Guide
+# Star‑Track Telescope – User Guide
 
 A step‑by‑step guide to operate the Star‑Track telescope system.
 
 ---
 
-## 🚀 1. Prerequisites
+##  1. Prerequisites 🚀
 
 Before starting, make sure everything is correctly installed:
 
@@ -17,20 +17,20 @@ Before starting, make sure everything is correctly installed:
 
 ---
 
-## 🟢 2. Ready Mode
+##  2. Ready Mode 🟢
 
 * Complete the **calibration** process.  
 * The system must show **Ready Mode** before continuing.
 
 ---
 
-## 🧭 3. Polar Alignment
+##  3. Polar Alignment 🧭
 
 * Align the **RA motor axis** with your mount so it points toward **Polaris**.
 
 ---
 
-## 📍 4. GPS Position
+##  4. GPS Position 📍
 
 Choose one of the following:
 
@@ -42,14 +42,14 @@ Accurate GPS is required for correct tracking.
 
 ---
 
-## 🎯 5. Select a Mission
+##  5. Select a Mission 🎯
 
 * Open the mission list in the UI  
 * Choose the mission you want to run
 
 ---
 
-## 🔭 6. Center the Target (Using the Ocular)
+##  6. Center the Target (Using the Ocular) 🔭
 
 * Use the **eyepiece (ocular)** to center the target manually  
 * Move the telescope using the **joystick**  
@@ -59,7 +59,7 @@ Accurate GPS is required for correct tracking.
 
 ---
 
-## 📷 7. Re‑Enable the Camera
+##  7. Re‑Enable the Camera 📷
 
 Once the target is centered:
 
@@ -73,14 +73,14 @@ Tune until the target is clearly visible.
 
 ---
 
-## 📸 8. Capture Photos
+##  8. Capture Photos 📸
 
 * Use the UI to take photos  
 * Images are saved automatically
 
 ---
 
-## 🗂️ 9. Access Your Photos
+##  9. Access Your Photos 🗂️
 
 * Open the output folder to view your images  
 * You can also connect another device to **share the live camera feed** with friends
