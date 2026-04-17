@@ -11,7 +11,8 @@ It was decided to use DC motors with encoders to avoid missed ticks and reduce e
 ## Wiring
 The schematic below illustrates how all components are interconnected within the system.
 
-> ❗ **WARNING:** Missing image
+<img width="715" height="531" alt="Electric shematic" src="https://github.com/user-attachments/assets/bbe38005-dc13-4c1f-becc-83f3e5592ab6" />
+
 
 An emergency stop (E-stop) is included for safety, allowing immediate shutdown of the system when required.
 
