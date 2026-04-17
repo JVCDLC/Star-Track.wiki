@@ -1,5 +1,3 @@
-This page provides all the information needed to use the Star-Tracker
-
 # Star‑Track Telescope – User Guide
 
 A step‑by‑step guide to operate the Star‑Track telescope system.
