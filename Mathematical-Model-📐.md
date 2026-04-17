@@ -4,14 +4,14 @@ This document explains the mathematical foundations used by the Star‑Track tel
 
 ---
 
-# ⭐ 1. Celestial Localization (RA/Dec → Motor Angles)
+# 1. Celestial Localization (RA/Dec → Motor Angles)
 
 To point the telescope toward a target, the system starts from the object’s **Right Ascension (RA)** and **Declination (Dec)** obtained through the **Skyfield** library.  
 The reference orientation is the telescope aligned with **Polaris**, representing the **celestial north pole**.
 
 ---
 
-## 🔭 1.1 Declination Offset
+## 1.1 Declination Offset
 
 The celestial north pole is located at **Dec = +90°**.  
 To compute the telescope’s declination movement:
@@ -22,7 +22,7 @@ $$
 
 ---
 
-## 🕒 1.2 Right Ascension → Hour Angle (HA)
+## 1.2 Right Ascension → Hour Angle (HA)
 
 Right Ascension is converted into **Hour Angle (HA)** to compensate for Earth’s rotation and ensure that **0° always corresponds to celestial north**.
 
@@ -32,13 +32,13 @@ $$
 
 ---
 
-## ⚙️ 1.3 RA Motor Reference
+## 1.3 RA Motor Reference
 
 Because the declination motor moves only in the **east–west axis**, the RA motor must be referenced from **90°** to align with the mount’s geometry.
 
 ---
 
-## 🧮 1.4 Final Motor Equations
+## 1.4 Final Motor Equations
 
 By combining RA/Dec geometry, motor orientation, and sign conventions, the telescope uses:
 
@@ -54,7 +54,7 @@ $$
 
 ---
 
-# 🎥 2. Motor Movements Based on Camera Feedback
+# 2. Motor Movements Based on Camera Feedback
 
 When the user recenters an object (manually or automatically), the telescope must convert **camera pixel movement** into **motor movement**.
 
@@ -62,7 +62,7 @@ This is done in two steps:
 
 ---
 
-## 🔄 2.1 Step 1 — Camera Rotation Compensation
+## 2.1 Step 1 — Camera Rotation Compensation
 
 The camera may not be perfectly aligned with the telescope’s axes.  
 A rotation matrix corrects this misalignment:
@@ -77,7 +77,7 @@ $$
 
 ---
 
-## 🧭 2.2 Step 2 — Convert Telescope Motion to Motor Motion
+## 2.2 Step 2 — Convert Telescope Motion to Motor Motion
 
 ### Declination Motor
 
@@ -119,7 +119,7 @@ $$
 
 ---
 
-## 📌 Final Motor Correction Equations
+## Final Motor Correction Equations
 
 $$
 \Delta ra = \frac{\Delta y_{ra}}{\sin(\alpha_{dec})}
