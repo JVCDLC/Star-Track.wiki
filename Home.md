@@ -14,9 +14,11 @@ The goal of this project is to design and build a conversion kit that can be ins
 - Open-source hardware and software
 
 ## Documentation
-- [[Bill of Material]]  
-- [[Mechanical ⚙️]]  
+- [[Astronomic Photo Gallery 📸]]
+- [[Bill of Material]]
 - [[Electrical 🔌]]  
+- [[Mathematical Model 📐]]  
+- [[Mechanical ⚙️]]  
 - [[Software 💻]]
 - [[User guide]]
 ## Contribution
